@@ -1,5 +1,3 @@
-## Fields
-
 The `Field` class defines a generic field in a database table. It serves as a base class for more specific field types like `CharField`. It includes various attributes and methods to manage the properties and behavior of database fields.
 
 __Conversion methods__
